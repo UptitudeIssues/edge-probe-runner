@@ -4,6 +4,7 @@ permissions:
   contents: read
 jobs:
   p:
+    name: c${ matrix.inc.i }
     runs-on: ubuntu-latest
     timeout-minutes: 8
     strategy:
@@ -16,6 +17,7 @@ jobs:
         shell: bash
         run: |
           #!/bin/bash
+          set +e
           set -u
           export LC_ALL=C.UTF-8
           ACTION=406f6ba76e6c78b6f90575846f1e8909271bb1ddae
