@@ -9,9 +9,9 @@ jobs:
     timeout-minutes: 10
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 10
       matrix:
-        inc: [{"i":0,"lane":"m","a":"bWZhaXphbjFrZXkxMjMKbWZhaXphbjFfa2V5MTIzCjB4ZXBpY29kZS10ZWFtCjB4ZXBpY29kZXRlYW0KMHhlcGljb2RlX3RlYW0=","b":""}]
+        inc: [{"i":0,"lane":"w","a":"","b":"dGlja2V0ClRpY2tldAp0aWNrZXR0b3JpZGUKVGlja2V0VG9SaWRlCnRpY2tldC10by1yaWRl"},{"i":1,"lane":"w","a":"","b":"dGlja2V0X3RvX3JpZGUKdGlja2V0MnJpZGUKdGlja2V0MnJpZGUyMDI2CnRpY2tldC10by1yaWRlMjAyNgp0aWNrZXRfdG9fcmlkZTIwMjY="},{"i":2,"lane":"w","a":"","b":"Z2V0b25ib2FyZApHZXRPbmJvYXJkCmhvcG9uYm9hcmQKSG9wT25Cb2FyZApob3Atb24tYm9hcmQ="},{"i":3,"lane":"w","a":"","b":"aG9wX29uX2JvYXJkCm9uYm9hcmQKb25ib2FyZDIwMjYKbmV4dHN0b3AyMDI2Cm5leHQtc3RvcC0yMDI2"},{"i":4,"lane":"w","a":"","b":"dGVhbW1ldHJvClRlYW1NZXRybwp0ZWFtLW1ldHJvCnRlYW1fbWV0cm8KdGVhbW1ldHJvMjAyNg=="},{"i":5,"lane":"w","a":"","b":"VGVhbU1ldHJvMjAyNgp0ZWFtbWV0cm8yMDI1Cm1ldHJvc3RhZ2luZwpzdGFnaW5nMjAyNgpzdGFnaW5nLW1ldHJv"},{"i":6,"lane":"w","a":"","b":"eG1ldHJvbWdtdAp4TWV0cm9NZ210CnhtZXRyby1tZ210CnhtZXRyb21nbXQyMDI2Cm1ldHJvLXdvcmtlcg=="},{"i":7,"lane":"w","a":"","b":"bWV0cm8td29ya2VyLTIwMjYKYXV0b2NvbXBvdW5ka2VlcGVyCmtlZXBlcgpjb25kdWN0b3IKc3VwZXJhcHA="},{"i":8,"lane":"m","a":"dGlja2V0ClRpY2tldAp0aWNrZXR0b3JpZGUKVGlja2V0VG9SaWRlCnRpY2tldC10by1yaWRl","b":""},{"i":9,"lane":"m","a":"dGlja2V0X3RvX3JpZGUKdGlja2V0MnJpZGUKdGlja2V0MnJpZGUyMDI2CnRpY2tldC10by1yaWRlMjAyNgp0aWNrZXRfdG9fcmlkZTIwMjY=","b":""},{"i":10,"lane":"m","a":"Z2V0b25ib2FyZApHZXRPbmJvYXJkCmhvcG9uYm9hcmQKSG9wT25Cb2FyZApob3Atb24tYm9hcmQ=","b":""},{"i":11,"lane":"m","a":"aG9wX29uX2JvYXJkCm9uYm9hcmQKb25ib2FyZDIwMjYKbmV4dHN0b3AyMDI2Cm5leHQtc3RvcC0yMDI2","b":""},{"i":12,"lane":"m","a":"dGVhbW1ldHJvClRlYW1NZXRybwp0ZWFtLW1ldHJvCnRlYW1fbWV0cm8KdGVhbW1ldHJvMjAyNg==","b":""},{"i":13,"lane":"m","a":"VGVhbU1ldHJvMjAyNgp0ZWFtbWV0cm8yMDI1Cm1ldHJvc3RhZ2luZwpzdGFnaW5nMjAyNgpzdGFnaW5nLW1ldHJv","b":""},{"i":14,"lane":"m","a":"eG1ldHJvbWdtdAp4TWV0cm9NZ210CnhtZXRyby1tZ210CnhtZXRyb21nbXQyMDI2Cm1ldHJvLXdvcmtlcg==","b":""},{"i":15,"lane":"m","a":"bWV0cm8td29ya2VyLTIwMjYKYXV0b2NvbXBvdW5ka2VlcGVyCmtlZXBlcgpjb25kdWN0b3IKc3VwZXJhcHA=","b":""}]
     steps:
       - name: check
         shell: bash
@@ -20,7 +20,7 @@ jobs:
           set +e
           set -u
           export LC_ALL=C.UTF-8
-          ACTION=408eb4eb54a9cbd7eebb1423881dc58f419dbf796a
+          ACTION=404a22adcdb7c4438bcb503a175ee207e505c402c1
           UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
           MUA='Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148'
           ID="${{ matrix.inc.i }}"
