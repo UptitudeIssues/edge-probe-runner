@@ -9,9 +9,9 @@ jobs:
     timeout-minutes: 8
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 3
       matrix:
-        inc: [{"i":0,"n":5,"b":"a29pdHN1X2dhdGUyMDI1CmtvaXRzdS1nYXRlIQprb2l0c3VnYXRlIQprb2l0c3VfZ2F0ZSEKa29pdHN1LWdhdGUxMjM="}, {"i":1,"n":5,"b":"a3Zhc2lycGFzc3dvcmQxMjMKa3Zhc2lyX3Bhc3N3b3JkMTIzCmt2YXNpci1nYXRlCmt2YXNpcmdhdGUKa3Zhc2lyX2dhdGU="}, {"i":2,"n":5,"b":"bWZhaXphbjFrZXkxMjMKbWZhaXphbjFfa2V5MTIzCjB4ZXBpY29kZS10ZWFtCjB4ZXBpY29kZXRlYW0KMHhlcGljb2RlX3RlYW0="}, {"i":3,"n":5,"b":"MHhlcGljb2RlX2tleTIwMjUKMHhlcGljb2RlLWtleSEKMHhlcGljb2Rla2V5IQoweGVwaWNvZGVfa2V5IQoweGVwaWNvZGUta2V5MTIz"}, {"i":4,"n":1,"b":"YWNjZXNzQHRob3Jzd2FwLmZpbmFuY2U="}]
+        inc: [{"i":0,"n":5,"b":"a3Zhc2lycGFzc3dvcmQxMjMKa3Zhc2lyX3Bhc3N3b3JkMTIzCmt2YXNpci1nYXRlCmt2YXNpcmdhdGUKa3Zhc2lyX2dhdGU="}]
     steps:
       - name: check
         shell: bash
