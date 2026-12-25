@@ -9,9 +9,9 @@ jobs:
     timeout-minutes: 10
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 2
       matrix:
-        inc: [{"i":0,"lane":"m","a":"bWZhaXphbjFfcGFzc3dvcmQKbWZhaXphbjEtcGFzc3dvcmQyMDI1Cm1mYWl6YW4xcGFzc3dvcmQyMDI1Cm1mYWl6YW4xX3Bhc3N3b3JkMjAyNQptZmFpemFuMS1wYXNzd29yZDEyMw==","b":""}, {"i":1,"lane":"m","a":"bWZhaXphbjFrZXkxMjMKbWZhaXphbjFfa2V5MTIzCjB4ZXBpY29kZS10ZWFtCjB4ZXBpY29kZXRlYW0KMHhlcGljb2RlX3RlYW0=","b":""}, {"i":2,"lane":"m","a":"cGF6LXRzc3dhcApwYXotdHNfc3dhcApwYXotdHMtc3dhcDIwMjYKcGF6LXRzc3dhcDIwMjYKcGF6LXRzX3N3YXAyMDI2","b":""}]
+        inc: [{"i":0,"lane":"m","a":"bWZhaXphbjFrZXkxMjMKbWZhaXphbjFfa2V5MTIzCjB4ZXBpY29kZS10ZWFtCjB4ZXBpY29kZXRlYW0KMHhlcGljb2RlX3RlYW0=","b":""}]
     steps:
       - name: check
         shell: bash
